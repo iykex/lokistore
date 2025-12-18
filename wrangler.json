@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "lokistore",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "bbab3977-49b2-4955-990d-8221367f72e7",
+			"database_name": "lokistore-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
